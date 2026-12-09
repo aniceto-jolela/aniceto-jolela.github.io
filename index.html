@@ -196,7 +196,7 @@ footer p{font-size:0.75rem;color:var(--text3)}
     <div class="glow-orb orb3"></div>
   </div>
   <div class="hero-content fade-in">
-    <div class="hero-tag"><span data-i18n="hero_available">Available for hire · Angola & Remote</span></div>
+    <div class="hero-tag"><span data-i18n="hero_available">Available to worldwide remote contracts or international relocation.</span></div>
     <h1 class="hero-name">
       <span class="first">Wyllionceto</span>
       <span class="last">Aniceto-Jolela</span>
@@ -418,7 +418,7 @@ footer p{font-size:0.75rem;color:var(--text3)}
 </section>
 
 <footer>
-  <p>© 2025 Wyllionceto Aniceto-Jolela · Full Stack Developer · <span data-i18n="footer_text">Crafted with precision</span> ⚡</p>
+  <p>© 2025 Wyllionceto | Aniceto-Jolela · Full Stack Developer · <span data-i18n="footer_text">Crafted with precision</span> ⚡</p>
 </footer>
 
 <script>
@@ -426,7 +426,7 @@ footer p{font-size:0.75rem;color:var(--text3)}
 const T = {
   en:{
     nav_about:"About",nav_skills:"Skills",nav_projects:"Projects",nav_contact:"Contact",
-    hero_available:"Available for hire · Angola & Remote",
+    hero_available:"Available to worldwide remote contracts or international relocation.",
     hero_title:"Full Stack Developer",hero_title2:"Security Specialist",hero_title3:"Data Analyst",
     hero_desc:"Building production-grade applications across web, mobile, desktop, and enterprise platforms. Specializing in Django, cybersecurity, and scalable architecture — delivering solutions that perform at scale.",
     hero_cta1:"View GitHub",hero_cta2:"LinkedIn Profile",hero_cta3:"Hire Me",
@@ -451,7 +451,7 @@ const T = {
   },
   pt:{
     nav_about:"Sobre",nav_skills:"Habilidades",nav_projects:"Projetos",nav_contact:"Contato",
-    hero_available:"Disponível para contratação · Angola & Remoto",
+    hero_available:"Disponível para contratos remotos globais ou recolocação internacional.",
     hero_title:"Desenvolvedor Full Stack",hero_title2:"Especialista em Segurança",hero_title3:"Analista de Dados",
     hero_desc:"Construindo aplicações de nível produtivo em web, mobile, desktop e plataformas empresariais. Especializado em Django, cibersegurança e arquitetura escalável — entregando soluções de alta performance.",
     hero_cta1:"Ver GitHub",hero_cta2:"Perfil LinkedIn",hero_cta3:"Contratar",
@@ -476,7 +476,7 @@ const T = {
   },
   fr:{
     nav_about:"À propos",nav_skills:"Compétences",nav_projects:"Projets",nav_contact:"Contact",
-    hero_available:"Disponible pour embauche · Angola & À distance",
+    hero_available:"Disponible pour des contrats en télétravail à l'international ou pour une relocalisation.",
     hero_title:"Développeur Full Stack",hero_title2:"Spécialiste Sécurité",hero_title3:"Analyste de Données",
     hero_desc:"Développement d'applications de niveau production sur web, mobile, bureau et plateformes d'entreprise. Spécialisé en Django, cybersécurité et architecture scalable.",
     hero_cta1:"Voir GitHub",hero_cta2:"Profil LinkedIn",hero_cta3:"M'embaucher",
@@ -500,7 +500,7 @@ const T = {
   },
   de:{
     nav_about:"Über mich",nav_skills:"Fähigkeiten",nav_projects:"Projekte",nav_contact:"Kontakt",
-    hero_available:"Verfügbar zur Einstellung · Angola & Remote",
+    hero_available:"Verfügbar für internationale Remote-Kontrakte oder internationale Relokation.",
     hero_title:"Full-Stack-Entwickler",hero_title2:"Sicherheitsspezialist",hero_title3:"Datenanalyst",
     hero_desc:"Entwicklung produktionsreifer Anwendungen für Web, Mobile, Desktop und Enterprise-Plattformen. Spezialisiert auf Django, Cybersicherheit und skalierbare Architektur.",
     hero_cta1:"GitHub ansehen",hero_cta2:"LinkedIn-Profil",hero_cta3:"Einstellen",
@@ -524,7 +524,7 @@ const T = {
   },
   zh:{
     nav_about:"关于",nav_skills:"技能",nav_projects:"项目",nav_contact:"联系",
-    hero_available:"招聘中 · 安哥拉 & 远程",
+    hero_available:"寻找全球远程工作或国际工作派遣机会。",
     hero_title:"全栈开发者",hero_title2:"安全专家",hero_title3:"数据分析师",
     hero_desc:"构建跨 Web、移动端、桌面端及企业级平台的生产级应用程序。专注于 Django、网络安全和可扩展架构。",
     hero_cta1:"查看 GitHub",hero_cta2:"LinkedIn 主页",hero_cta3:"联系我",
@@ -560,14 +560,16 @@ function setLang(l){
 
 // ===== PROJECTS DATA =====
 const projects=[
-  {id:1,cat:'backend',name:'Full Stack Application',desc:'Production-grade user directory management system built with TypeScript. Full CRUD operations, authentication, and REST API.',stack:['TypeScript','Node.js','REST API','SQL'],url:'https://github.com/aniceto-jolela/full-stack-application',color:'#3b82f6',emoji:'🏗️',type:'Web Application'},
-  {id:2,cat:'backend',name:'Django CRUD',desc:'Comprehensive user management system with Django backend and JavaScript frontend. Authentication, permissions, and database operations.',stack:['Django','Python','JavaScript','MySQL'],url:'https://github.com/aniceto-jolela/django-crud',color:'#14b8a6',emoji:'⚙️',type:'Backend'},
+  {id:1,cat:'backend',name:'Full Stack Application',desc:'Production-grade user directory management system built with TypeScript. Full CRUD operations, authentication, and REST API.',stack:['TypeScript','Node.js','REST API','SQL'],url:'https://full-stack-application-two.vercel.app/',color:'#3b82f6',emoji:'🏗️',type:'Web Application'},
+  {id:2,cat:'backend',name:'Django CRUD',desc:'Comprehensive user management system with Django backend and JavaScript frontend. Authentication, permissions, and database operations.',stack:['Django','Python','JavaScript','MySQL'],url:'https://django-crud-dh2q.onrender.com/',color:'#14b8a6',emoji:'⚙️',type:'Backend'},
   {id:3,cat:'library',name:'Inverse Code',desc:'Open-source Python encryption library designed to help developers encrypt and retrieve sensitive data with simplicity and security.',stack:['Python','Cryptography','Open Source','PyPI'],url:'https://github.com/aniceto-jolela/inverse-code',color:'#8b5cf6',emoji:'🔐',type:'Python Library'},
-  {id:4,cat:'web',name:'CIPL Platform',desc:'Full-featured web platform with user authentication, role management, and database-driven content. Production-grade PHP application.',stack:['PHP','MySQL','HTML','CSS','JS'],url:'https://github.com/aniceto-jolela/CIPL',color:'#f59e0b',emoji:'🌐',type:'Web Platform'},
-  {id:5,cat:'web',name:'Cefoca System',desc:'Complete inscription and registration system with 2 GitHub stars. Manages user registrations with validation and reporting features.',stack:['PHP','MySQL','HTML','Bootstrap'],url:'https://github.com/aniceto-jolela/cefoca',color:'#22c55e',emoji:'📋',type:'Web System'},
-  {id:6,cat:'web',name:'Django Auth Rain',desc:'Advanced authentication showcase platform using Django and Firebase. Demonstrates multiple authentication strategies in a single application.',stack:['Django','Firebase','JavaScript','OAuth'],url:'https://github.com/aniceto-jolela/django-authentication-rain',color:'#ef4444',emoji:'🔑',type:'Auth Platform'},
-  {id:7,cat:'enterprise',name:'Power BI Dashboards',desc:'Interactive business intelligence dashboards and data visualizations. Advanced DAX formulas, data modeling, and executive reporting.',stack:['Power BI','DAX','SQL Server','Excel'],url:'https://github.com/aniceto-jolela',color:'#f97316',emoji:'📊',type:'Enterprise BI'},
-  {id:8,cat:'enterprise',name:'Excel & Office Automation',desc:'Advanced Excel models with VBA automation, Word document templates, and PowerPoint presentation frameworks for enterprise use.',stack:['Excel','VBA','Word','PowerPoint','Access'],url:'https://github.com/aniceto-jolela',color:'#14b8a6',emoji:'📑',type:'Office Suite'},
+  {id:4,cat:'web',name:'RW Imobiliaria',desc:'RW Imobiliária specializes in real estate management, buying, selling, and renting properties, including lodging and residential rentals, as well as automotive brokerage (Rent Car & Taxi), operating in Angola and Portugal. We work with clients from diverse social levels, offering accessible, secure, and personalized solutions, combining innovation, transparency, and excellence in service. Production-grade PHP application.',stack:['PHP','MySQL','HTML','CSS','JS'],url:'https://rwimobiliariaa.com/',color:'#f59e0b',emoji:'🌐',type:'Web CRM'},
+  {id:5,cat:'web',name:'Gaf',desc:'Simplified school management for the Portuguese-speaking world. Centralize enrollments, payments, attendance, and assessments on a platform accessible to schools, teachers, and students in Portuguese-speaking countries.',stack:['REACT','NEST','HTML','CSS','JS'],url:'https://gafescolas.netlify.app/',color:'#f59e0b',emoji:'🌐',type:'Web Platform'},
+  {id:6,cat:'web',name:'CIPL Platform',desc:'Full-featured web platform with user authentication, role management, and database-driven content. Production-grade PHP application.',stack:['PHP','MySQL','HTML','CSS','JS'],url:'https://github.com/aniceto-jolela/CIPL',color:'#f59e0b',emoji:'🌐',type:'Web Platform'},
+  {id:7,cat:'web',name:'Cefoca System',desc:'Complete inscription and registration system with 2 GitHub stars. Manages user registrations with validation and reporting features.',stack:['PHP','MySQL','HTML','Bootstrap'],url:'https://github.com/aniceto-jolela/cefoca',color:'#22c55e',emoji:'📋',type:'Web System'},
+  {id:8,cat:'web',name:'Django Auth Rain',desc:'Advanced authentication showcase platform using Django and Firebase. Demonstrates multiple authentication strategies in a single application.',stack:['Django','Firebase','JavaScript','OAuth'],url:'https://github.com/aniceto-jolela/django-authentication-rain',color:'#ef4444',emoji:'🔑',type:'Auth Platform'},
+  {id:9,cat:'enterprise',name:'Power BI Dashboards',desc:'Interactive business intelligence dashboards and data visualizations. Advanced DAX formulas, data modeling, and executive reporting.',stack:['Power BI','DAX','SQL Server','Excel'],url:'https://github.com/aniceto-jolela',color:'#f97316',emoji:'📊',type:'Enterprise BI'},
+  {id:10,cat:'enterprise',name:'Excel & Office Automation',desc:'Advanced Excel models with VBA automation, Word document templates, and PowerPoint presentation frameworks for enterprise use.',stack:['Excel','VBA','Word','PowerPoint','Access'],url:'https://github.com/aniceto-jolela',color:'#14b8a6',emoji:'📑',type:'Office Suite'},
 ];
 
 let currentCat='all';
